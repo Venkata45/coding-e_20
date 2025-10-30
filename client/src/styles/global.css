@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply m-0 bg-white text-slate-900; }
+  html[data-theme='dark'] body { @apply bg-slate-950 text-slate-100; }
+}
+
+button { cursor: pointer; }
+
+.container-page { @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8; }
+.card { @apply bg-white rounded-xl shadow-card border border-slate-200/70; }
+html[data-theme='dark'] .card { @apply bg-slate-900 border-slate-800; }
+.card-body { @apply p-6 md:p-8; }
+.heading-hero { @apply text-2xl md:text-3xl font-semibold tracking-tight; }
+.subtle { @apply text-slate-500; }
+html[data-theme='dark'] .subtle { @apply text-slate-400; }
+.btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition shadow-sm; }
+.btn-primary { @apply bg-brand-600 hover:bg-brand-700 text-white; }
+.btn-outline { @apply border border-slate-300 hover:bg-slate-50; }
+html[data-theme='dark'] .btn-outline { @apply border-slate-700 hover:bg-slate-800; }
+.input { @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none ring-brand-500 focus:ring-2; }
+html[data-theme='dark'] .input { @apply border-slate-700 bg-slate-900; }
+.label { @apply block text-sm font-medium mb-1; }
+nav.appbar { @apply sticky top-0 z-40 border-b border-slate-200/70 bg-white/80 backdrop-blur; }
+html[data-theme='dark'] nav.appbar { @apply border-slate-800 bg-slate-950/70; }
+
+
